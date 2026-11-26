@@ -4,5 +4,5 @@ const DEFAULT_RATE = 0.06;
 
 export function salesTax(subtotal: number, region: string): number {
   const rate = RATES[region] ?? DEFAULT_RATE;
-  return Math.round(subtotal * rate * 100) / 100;
+  return Math.ceil(subtotal * rate * 100) / 100;
 }
